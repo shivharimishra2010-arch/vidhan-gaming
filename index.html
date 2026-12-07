@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VIDHAN GAMING</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a class="logo" href="#">VIDHAN <span>GAMING</span></a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#games">Games</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <p class="tag">WELCOME TO THE ULTIMATE GAME ZONE</p>
+  <h1>PLAY YOUR <span>FAVORITE</span> GAME</h1>
+  <p>Discover exciting games and choose your next adventure.</p>
+  <a class="main-btn" href="#categories">EXPLORE GAMES</a>
+</section>
+
+<section class="section" id="categories">
+  <h2>GAME <span>CATEGORIES</span></h2>
+  <p class="sub">Choose a category to explore games</p>
+
+  <div class="category-grid">
+    <button class="category-card" data-category="Sports">
+      <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=700" alt="Sports">
+      <span>SPORTS</span>
+    </button>
+    <button class="category-card" data-category="Racing">
+      <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=700" alt="Racing">
+      <span>RACING</span>
+    </button>
+    <button class="category-card" data-category="Puzzle">
+      <img src="https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=700" alt="Puzzle">
+      <span>PUZZLE</span>
+    </button>
+    <button class="category-card" data-category="Arcade">
+      <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=700" alt="Arcade">
+      <span>ARCADE</span>
+    </button>
+    <button class="category-card" data-category="Casual">
+      <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=700" alt="Casual">
+      <span>CASUAL</span>
+    </button>
+  </div>
+</section>
+
+<section class="section" id="games">
+  <h2>EXPLORE <span>GAMES</span></h2>
+  <p class="sub" id="category-title">All featured games</p>
+
+  <div class="filters">
+    <button class="filter active" data-category="All">All</button>
+    <button class="filter" data-category="Sports">Sports</button>
+    <button class="filter" data-category="Racing">Racing</button>
+    <button class="filter" data-category="Puzzle">Puzzle</button>
+    <button class="filter" data-category="Arcade">Arcade</button>
+    <button class="filter" data-category="Casual">Casual</button>
+  </div>
+
+  <div class="game-grid" id="game-grid"></div>
+</section>
+
+<footer>
+  <h2>VIDHAN <span>GAMING</span></h2>
+  <p>Made for gamers. Made by Vidhan.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
